@@ -1,0 +1,17 @@
+schema: spec-driven
+
+context: |
+  Proyecto: Sistema Escolar LDL.
+  Metodologia: LIDR Development Lifecycle (LDL).
+  Arquitectura objetivo: frontend Next.js, backend NestJS y PostgreSQL con Prisma ORM.
+  La especificacion es la fuente de verdad y cada cambio nace de una Historia de Usuario.
+
+rules:
+  proposal:
+    - Mantener el alcance alineado con la Historia de Usuario activa.
+  specs:
+    - Relacionar cada requisito con criterios de aceptacion verificables.
+  design:
+    - Respetar el contexto y las convenciones almacenadas en .ldl/context/.
+  tasks:
+    - Incluir validacion y evidencia antes del cierre de la iteracion.
