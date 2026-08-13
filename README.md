@@ -6,7 +6,7 @@ Sistema de gestion escolar desarrollado con LIDR Development Lifecycle (LDL), un
 
 Construir progresivamente una plataforma modular para gestionar usuarios, instituciones, docentes, estudiantes, acudientes, matriculas, pagos, asistencia, calificaciones, boletines y reportes academicos.
 
-HU-001 inicializa solamente la estructura metodologica. No incluye codigo funcional, modelos de negocio, APIs ni interfaces.
+El estado actual incluye la estructura metodologica de HU-001 y el modelo persistente de acceso de HU-002. Autenticacion, APIs e interfaces siguen fuera del alcance implementado.
 
 ## Flujo LDL
 
@@ -54,7 +54,7 @@ project-root/
 |   |-- changes/                # Cambios propuestos y trazables
 |   |-- specs/                  # Especificaciones vigentes
 |   `-- config.yaml             # Configuracion OpenSpec del proyecto
-|-- backend/                    # Futura aplicacion NestJS
+|-- backend/                    # Prisma y futura aplicacion NestJS
 |-- frontend/                   # Futura aplicacion Next.js
 |-- docs/
 |   |-- iterations/             # Documentacion compartida de iteraciones
@@ -83,4 +83,4 @@ project-root/
 - Especificaciones: OpenSpec.
 - Control de versiones: Git y GitHub con Git Flow.
 
-Los frameworks se inicializaran en Historias de Usuario posteriores cuando exista una especificacion que lo requiera.
+Prisma esta inicializado para el modelo de acceso. NestJS y Next.js se inicializaran en Historias de Usuario posteriores cuando una especificacion lo requiera.
